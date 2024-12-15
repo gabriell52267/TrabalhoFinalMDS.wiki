@@ -3,7 +3,11 @@
 ## Funcionais
 
 ### Gestão de Quartos
-- Permitir CRUD (criar, ler, atualizar e deletar) de quartos.
+- Gerenciar quartos:
+  - Criar 
+  - Ver 
+  - Editar 
+  - Eliminar
 - Armazenar informações detalhadas dos quartos:
   - Capacidade
   - Camas
