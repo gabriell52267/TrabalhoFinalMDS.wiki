@@ -3,7 +3,7 @@
 ## Gestores do Sistema
 - **Gerenciamento de Quartos**:
   - Criar, editar e remover quartos com todas as suas características.
-  - Alterar qualquer propriedade dos quartos a qualquer momento.
+  - Alterar qualquer  característica dos quartos a qualquer momento.
 - **Manutenção**:
   - Consultar a lista de quartos que necessitam de manutenção e o tipo de manutenção requerido.
   - Registar manutenções realizadas nos quartos.
