@@ -5,7 +5,7 @@
   - Criar, editar e remover quartos com todas as suas características.
   - Alterar qualquer  característica dos quartos a qualquer momento.
 - **Manutenção**:
-  - Consultar a lista de quartos que necessitam de manutenção e o tipo de manutenção requerido.
+  - Consultar quartos que precisam de manutenção e o tipo de manutenção.
   - Registar manutenções realizadas nos quartos.
 - **Reservas**:
   - Realizar, modificar e cancelar reservas.
